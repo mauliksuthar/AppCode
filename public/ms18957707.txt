@@ -1,0 +1,5 @@
+﻿{
+  "Description": "Domain ownership verification file for Microsoft 365 - place in the website root",
+  "Domain": "appcoreinnovations.com",
+  "Id": "6be3a67f-c587-4011-9b8c-c172c712cdc9"
+}
