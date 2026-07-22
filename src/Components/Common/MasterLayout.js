@@ -125,10 +125,10 @@ function MasterLayout({ children }) {
                                                                 <li className="has-children has-children--multilevel-submenu ">
                                                                     <a href="#"><span>Services</span></a>
                                                                     <ul className="submenu">
-                                                                        <li><a className="menu-font-weight" href="#"><span>Web App Development</span></a></li>
-                                                                        <li><a className="menu-font-weight" href="#"><span>Mobile App Development</span></a></li>
-                                                                        <li><a className="menu-font-weight" href="#"><span>Cross Platform App Development</span></a></li>
-                                                                        <li><a className="menu-font-weight" href="#"><span>UI/UX Development</span></a></li>
+                                                                        <li><a className="menu-font-weight" href="/services/web-app-development"><span>Web App Development</span></a></li>
+                                                                        <li><a className="menu-font-weight" href="/services/mobile-app-development"><span>Mobile App Development</span></a></li>
+                                                                        <li><a className="menu-font-weight" href="/services/cross-platform-app-development"><span>Cross Platform App Development</span></a></li>
+                                                                        <li><a className="menu-font-weight" href="/services/ui-ux-development"><span>UI/UX Development</span></a></li>
                                                                     </ul>
                                                                 </li>
 
@@ -341,10 +341,10 @@ function MasterLayout({ children }) {
                             <div className="col-lg-2 col-md-4 col-sm-6 footer-widget" >
                                 <h6 className="footer-widget__title mb-20">IT Services</h6>
                                 <ul className="footer-widget__list" >
-                                    <li><a href="#" className="hover-style-link">Web App Development</a></li>
-                                    <li><a href="#" className="hover-style-link">Mobile App Development</a></li>
-                                    <li><a href="#" className="hover-style-link">Cross Platfrom App Development</a></li>
-                                    <li><a href="#" className="hover-style-link">UI/UX Development</a></li>
+                                    <li><a href="/services/web-app-development" className="hover-style-link">Web App Development</a></li>
+                                    <li><a href="/services/mobile-app-development" className="hover-style-link">Mobile App Development</a></li>
+                                    <li><a href="/services/cross-platform-app-development" className="hover-style-link">Cross Platfrom App Development</a></li>
+                                    <li><a href="/services/ui-ux-development" className="hover-style-link">UI/UX Development</a></li>
                                 </ul>
                             </div>
                             {/* <div className="col-lg-2 col-md-4 col-sm-6 footer-widget">
@@ -446,10 +446,10 @@ function MasterLayout({ children }) {
                                 <li className="has-children">
                                     <a href="#">Services</a>
                                     <ul className="sub-menu">
-                                        <li><a ><span>Web App Development</span></a></li>
-                                        <li><a ><span>Mobile App Development</span></a></li>
-                                        <li><a ><span>Cross Platform App Development</span></a></li>
-                                        <li><a ><span>UI/UX Development</span></a></li>
+                                        <li><a href="/services/web-app-development"><span>Web App Development</span></a></li>
+                                        <li><a href="/services/mobile-app-development"><span>Mobile App Development</span></a></li>
+                                        <li><a href="/services/cross-platform-app-development"><span>Cross Platform App Development</span></a></li>
+                                        <li><a href="/services/ui-ux-development"><span>UI/UX Development</span></a></li>
 
                                     </ul>
                                 </li>

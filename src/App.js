@@ -10,6 +10,10 @@ import Technologies from './Components/Technologies';
 import CookiesPolicy from './Components/CookiesPolicy'
 import WhyChooseus from './Components/WhyChooseus'
 import EmailSend from './Components/emailsend'
+import ServiceWebAppDevelopment from './Components/ServiceWebAppDevelopment'
+import ServiceMobileAppDevelopment from './Components/ServiceMobileAppDevelopment'
+import ServiceCrossPlatformAppDevelopment from './Components/ServiceCrossPlatformAppDevelopment'
+import ServiceUiUxDevelopment from './Components/ServiceUiUxDevelopment'
 import NextJs from './Components/Tech/NextJs'
 import ReactJs from './Components/Tech/ReactJs'
 import ViteJs from './Components/Tech/ViteJs'
@@ -42,6 +46,10 @@ const App = () => {
             <Route path="/cookies-policy" element={<CookiesPolicy />} />
             <Route path="/why-choose-us" element={<WhyChooseus />} />
             <Route path="/email-send" element={<EmailSend />} />
+            <Route path="/services/web-app-development" element={<ServiceWebAppDevelopment />} />
+            <Route path="/services/mobile-app-development" element={<ServiceMobileAppDevelopment />} />
+            <Route path="/services/cross-platform-app-development" element={<ServiceCrossPlatformAppDevelopment />} />
+            <Route path="/services/ui-ux-development" element={<ServiceUiUxDevelopment />} />
             <Route path="/tech/next-js" element={<NextJs />} />
             <Route path="/tech/react-js" element={<ReactJs />} />
             <Route path="/tech/vite-js" element={<ViteJs />} />
